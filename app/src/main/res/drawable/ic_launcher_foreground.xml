@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Central Neural Synapse Connections -->
+    <path
+        android:pathData="M54,54 L34,36 M54,54 L74,36 M54,54 L30,60 M54,54 L78,60 M54,54 L54,82"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeColor="#5E7CFF" />
+
+    <!-- External Synaptic pathways Ring -->
+    <path
+        android:pathData="M 54 22 A 32 32 0 1 1 53.9 22 Z"
+        android:strokeWidth="1.5"
+        android:strokeColor="#2DFDFD" />
+
+    <!-- Intersecting Memory Orbit -->
+    <path
+        android:pathData="M 54 30 A 24 12 45 1 1 53.9 30"
+        android:strokeWidth="2.5"
+        android:strokeColor="#A857FF" />
+
+    <!-- Central Intelligent Core (Gradient Fill) -->
+    <path
+        android:pathData="M54,54m-12,0a12,12 0 1,1 24,0a12,12 0 1,1 -24,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="42"
+                android:startY="42"
+                android:endX="66"
+                android:endY="66">
+                <item android:offset="0.0" android:color="#2DFDFD" />
+                <item android:offset="1.0" android:color="#A857FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Synaptic Nodes -->
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M54,54m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#2DFDFD"
+        android:pathData="M34,36m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#A857FF"
+        android:pathData="M74,36m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#2DFDFD"
+        android:pathData="M30,60m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#A857FF"
+        android:pathData="M78,60m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+    <path
+        android:fillColor="#ffffff"
+        android:pathData="M54,82m-4,0a4,4 0 1,1 8,0a4,4 0 1,1 -8,0" />
+
+</vector>

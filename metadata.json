@@ -1,0 +1,6 @@
+{
+  "name": "Memory Brain",
+  "description": "A personal AI chat bot that remembers everything about you, acting as a human brain-like companion memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
